@@ -22,13 +22,20 @@
  
 
 3. ## Accept/Decline Application
+* As a pet owner, I want to review applications from pet sitters interested in my job.
+* As a pet owner, I want to communicate with pet sitters who have applied for my job to ask questions or discuss details.
+* As a pet owner, I want to accept or reject job applications from pet sitters.
+
 4. ## View/Edit Profile
 * As a pet owner i want to view my own profile.
 * As a pet owner i want to edit my own profile.
 * As a pet Sitter i want to view my own profile.
 * As a pet Sitter i want to edit my own profile.
 
-5. ## View available Jobs
-6. ## Apply for job
-7. ## 
 
+5. ## View available Jobs
+* As a Pet Sitter, I want to browse and search for available pet sitting jobs based on the location and availability.
+
+6. ## Apply for job
+* As a Pet Sitter, I want to apply for pet sitting jobs.
+7. ## 
