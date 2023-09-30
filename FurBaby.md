@@ -16,11 +16,18 @@
 * As a Pet Sitter, I want to reset my password via email if I forget my password.
 * As a Pet Sitter, I want to log in on FurBaby with my username, and password.
 
-2. ## Post jobs
-* As a Pet Owner, 
+2. ## Post/edit jobs
+* As a Pet Owner i want to create and post a new job with the following information-Date, time, general location, pet(s), additional services and pay range.
+* As a pet owner i want to modify my existing job posting.
+ 
 
 3. ## Accept/Decline Application
 4. ## View/Edit Profile
+* As a pet owner i want to view my own profile.
+* As a pet owner i want to edit my own profile.
+* As a pet Sitter i want to view my own profile.
+* As a pet Sitter i want to edit my own profile.
+
 5. ## View available Jobs
 6. ## Apply for job
 7. ## 
