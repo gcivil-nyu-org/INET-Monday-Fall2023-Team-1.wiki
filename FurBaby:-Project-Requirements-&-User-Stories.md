@@ -46,7 +46,6 @@ They can register and login on our platform using their NYU email ID and passwor
 | Pet Owner   | Pet Sitter |
 | ----------- | ----------- |
 | Create, Edit, Remove Job Postings for pet(s) | View all eligible job listings |
-| Manage profiles for pets with the following information - Pet name, breed, age, colour, picture, health requirements, chip number (ID)| View Pet profile of owner relevant to the job posting |
 | Review applicants for a particular sitting job | Apply with profile to the sitting job postings |
 | Accept / Decline candidate applications for the sitting job | Manage contact with pet owner during and before job |
 | View history of past jobs scheduled and the sitters employed | View history of all jobs previously completed |
