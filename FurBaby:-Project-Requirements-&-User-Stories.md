@@ -1,4 +1,4 @@
-# FurBaby: High-Level Context Diagram
+# High-Level Context Diagram
 
 ![image](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-1/assets/6604943/1042c762-461a-4af6-86a7-14b67568b624)
 
